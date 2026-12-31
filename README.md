@@ -1,4 +1,12 @@
-# 🏓 TopspinLM — a tiny model learns to play table tennis
+<!-- LOGO -->
+<h1>
+<p align="center">
+  <img src="/assets/topspinlm.png" alt="TopspinLM logo" width="256">
+  <br>TopspinLM
+</p>
+</h1>
+
+A tiny model learns to play table tennis.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mcoder-dev/topspin-lm/blob/main/notebooks/TopspinLM_Colab.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
