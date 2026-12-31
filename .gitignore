@@ -1,0 +1,19 @@
+# local scratch / full-run outputs (final artifacts are copied to results/)
+dev/
+topspinlm_out/
+topspinlm_out_quick/
+workspace.tar.gz
+topspinlm_results.zip
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+dist/
+build/
+.venv/
+
+# source copies kept only under notebooks/ and docs/
+TopspinLM_Colab.ipynb
+TopspinLM_PLAN.md
