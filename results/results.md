@@ -1,4 +1,4 @@
-# TopspinLM — results
+# TopspinLM ? results
 
 | model | params | env steps | return rate | touched ball | mean reward |
 |---|---:|---:|---:|---:|---:|
